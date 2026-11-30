@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T14:53:40.206Z",
+  "fetchedAt": "2026-11-30T18:03:26.882Z",
   "pinned": [
     {
       "name": "lookout",
@@ -67,7 +67,7 @@
     }
   ],
   "calendar": {
-    "total": 1319,
+    "total": 1307,
     "weeks": [
       {
         "days": [
@@ -2103,6 +2103,11 @@
             "date": "2026-11-29",
             "count": 0,
             "weekday": 0
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "weekday": 1
           }
         ]
       }
